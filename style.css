@@ -80,8 +80,8 @@ body {
 
 /* Hero Section */
 .hero {
-  background: #f8f9fa;
-  padding: 100px 0 60px;
+    background: #f8f9fa;
+    padding: 274px 0 249px;
 }
 
 .hero-text h1 {
@@ -142,7 +142,7 @@ body {
 
 /* Custom indicators */
 .carousel-indicators {
-    bottom: -70px;
+    bottom: -170px;
 }
 
 .carousel-indicators [data-bs-target] {
