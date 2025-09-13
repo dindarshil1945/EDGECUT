@@ -1,0 +1,421 @@
+/* General font */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.nav-link.active {
+  color: #5fb6b0 !important; /* highlight active link */
+}
+
+/* Login link with icon + text */
+.login-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.login-link i {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.login-link:hover {
+  color: #5fb6b0;
+}
+
+/* Search icon separate styling */
+.search-link {
+  font-size: 20px;
+  color: #000;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.search-link:hover {
+  color: #5fb6b0;
+}
+
+/* Make toggler align nicely on mobile */
+.navbar-toggler {
+  padding: 4px 6px;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    text-align: center;
+  }
+
+  .navbar-nav {
+    margin-bottom: 1rem;
+  }
+}
+/* Prevent icons from dropping down */
+.navbar .login-link,
+.navbar .search-link {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-toggler {
+  padding: 4px 6px;
+}
+
+
+/* Hero Section */
+.hero {
+  background: #f8f9fa;
+  padding: 100px 0 60px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #000;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  color: #555;
+  max-width: 500px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons .btn {
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.btn-orange {
+  background-color: #f77f00;
+  color: #fff;
+}
+
+.btn-orange:hover {
+  background-color: #e76f00;
+}
+
+.btn-blue {
+  background-color: #5fb6b0;
+  color: #fff;
+}
+
+.btn-blue:hover {
+  background-color: #4ea09a;
+}
+
+/* Hero Image */
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Custom indicators */
+.carousel-indicators {
+    bottom: -70px;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #bbb;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.carousel-indicators .active {
+  background-color: #f77f00;
+}
+
+/* Buttons */
+.hero-buttons .btn {
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: all 0.2s linear; /* quick, direct switch */
+  border: 2px solid transparent;
+}
+
+/* Orange Button */
+.btn-orange {
+  background-color: #f77f00;
+  color: #fff;
+  border-color: #f77f00;
+}
+
+.btn-orange:hover {
+  background-color: #fff;
+  color: #f77f00;
+  border-color: #f77f00;
+}
+
+/* Blue Button */
+.btn-blue {
+  background-color: #5fb6b0;
+  color: #fff;
+  border-color: #5fb6b0;
+}
+
+.btn-blue:hover {
+  background-color: #fff;
+  color: #5fb6b0;
+  border-color: #5fb6b0;
+}
+
+
+
+/* Section title */
+.section-title {
+  font-weight: 700;
+  font-size: 28px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 30px;
+  white-space: nowrap;    /* keep text in one line */
+  overflow: hidden;       /* hide extra text */
+  text-overflow: ellipsis; /* show ... if too long */
+}
+
+
+
+/* Furniture Section */
+/* Furniture Section */
+.furniture-card {
+  background: #f9f9f9;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  min-height: 300px;   /* make card longer */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.furniture-card:hover {
+  transform: translateY(-5px);
+}
+
+.furniture-img {
+  max-width: 160px;  /* smaller image */
+}
+
+.furniture-title {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.furniture-price {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 0;
+}
+
+.buy-now {
+  font-size: 14px;
+  font-weight: 500;
+  color: #5fb6b0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.buy-now:hover {
+  color: #f77f00; /* orange hover */
+}
+
+
+
+/* About Us Section */
+.about-section {
+  background: #f7f9f8;
+}
+
+.about-text {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Custom Button (same style as hero buttons) */
+.btn-custom {
+  background-color: #5fb6b0;
+  color: #fff;
+  font-weight: 500;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #fff;
+  color: #5fb6b0;
+  border: 1px solid #5fb6b0;
+}
+
+.abt-img{
+    margin-bottom: 30px;
+}
+
+
+/* Blog Section */
+.blog-card {
+  background: #fff;
+  border-radius: 0;        /* removed border radius */
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 420px;           /* longer height */
+  width: 90%;              /* reduce width a bit */
+  margin: 0 auto;          /* center align inside column */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* subtle shadow */
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12); /* stronger on hover */
+}
+
+
+.blog-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.blog-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.blog-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Read More Button */
+.blog-btn {
+  background-color: #5fb6b0;
+  color: #fff;
+  padding: 6px 16px;
+  font-size: 14px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.blog-btn:hover {
+  background-color: #fff;
+  color: #5fb6b0;
+  border: 1px solid #5fb6b0;
+}
+
+
+/* Contact Section */
+.contact-section {
+  background: #F7F9F8;   /* new background */
+  padding: 60px 0;
+}
+
+.contact-section .section-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.contact-section .form-control {
+  border-radius: 0;
+  border: 1px solid #ddd;
+  padding: 12px;
+  font-size: 15px;
+  background: #fff;
+}
+
+.contact-section .btn-submit {
+  background: #5fb6b0;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 0;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+  width: 140px;
+}
+
+.contact-section .btn-submit:hover {
+  background: #fff;
+  color: #5fb6b0;
+  border: 1px solid #5fb6b0;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: 1px solid #ddd;
+}
+
+
+
+
+
+.blog-card {
+  height: 100%;              /* make all cards stretch evenly */
+  display: flex;
+  flex-direction: column;    /* stack content vertically */
+  justify-content: space-between;
+  padding-bottom: 20px;      /* extra space for button */
+}
+
+.blog-card .card-body {
+  flex-grow: 1;              /* take available height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.blog-card .btn {
+  align-self: flex-start;    /* keep button aligned properly */
+  margin-top: auto;          /* push button to bottom */
+  border-radius: 0px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
